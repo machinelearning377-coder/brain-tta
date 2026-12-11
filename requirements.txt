@@ -1,0 +1,22 @@
+# Deep learning
+# Use a PyTorch build compatible with the CUDA runtime when running on a GPU.
+torch
+
+# Numerical computing and data handling
+numpy
+pandas
+scipy
+scikit-learn
+
+# Neuroimaging
+nibabel
+
+# Visualization and notebook utilities
+matplotlib
+ipython
+
+# Dataset acquisition, spreadsheet support, and progress display
+boto3
+tqdm
+openpyxl
+xlrd
