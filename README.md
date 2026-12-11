@@ -17,17 +17,17 @@ The framework combines structural MRI and functional MRI representations, suppor
 The following three figures show the overall architecture, the source-model training procedure, and participant-specific test-time adaptation.
 
 <p align="center">
-  <img src="figures/figure_1.png" alt="Figure 1. Overall Fair-STMoE architecture" width="100%">
+  <img src="figures/figure_01.png" alt="Figure 1. Overall Fair-STMoE architecture" width="100%">
 </p>
 <p align="center"><em>Figure 1. Overall Fair-STMoE architecture, including structural pretraining, multimodal representation learning, fairness-aware expert routing, and selective low-rank test-time adaptation.</em></p>
 
 <p align="center">
-  <img src="figures/figure_2.png" alt="Figure 2. Two-stage Fair-STMoE training strategy" width="100%">
+  <img src="figures/figure_02.png" alt="Figure 2. Two-stage Fair-STMoE training strategy" width="100%">
 </p>
 <p align="center"><em>Figure 2. Two-stage training strategy: structural encoder pretraining followed by multimodal spatiotemporal learning and fairness-regularized optimization.</em></p>
 
 <p align="center">
-  <img src="figures/figure_3.png" alt="Figure 3. Participant-specific selective LoRA-TTA" width="100%">
+  <img src="figures/figure_03.png" alt="Figure 3. Participant-specific selective LoRA-TTA" width="100%">
 </p>
 <p align="center"><em>Figure 3. Participant-specific selective LoRA-TTA with stochastic prediction consistency, age-guided eligibility, modality-specific low-rank projections, and feature-preserving optimization.</em></p>
 
